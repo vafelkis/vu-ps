@@ -1,0 +1,21 @@
+0100  B8 34 12              MOV AX, 01234h
+0103  BB 05 01              MOV BX, 00105h
+0106  88 F9                 MOV CL, BH
+0108  81 BF 05 01 04 08     CMP WORD PTR [BX+00105h], 00804h
+010E  01 D8                 ADD AX, BX
+0110  83 EB 03              SUB BX, 00003h
+0113  40                    INC AX
+0114  4B                    DEC BX
+0115  1E                    PUSH DS
+0116  1F                    POP DS
+0117  50                    PUSH AX
+0118  5A                    POP DX
+0119  8A 07                 MOV AL, BYTE PTR [BX]
+011B  89 07                 MOV WORD PTR [BX], AX
+011D  F6 E3                 MUL BL
+011F  F6 F3                 DIV BL
+0121  E8 02 00              CALL 00126h
+0124  EB 01                 JMP SHORT 00127h
+0126  C3                    RET
+0127  B8 00 4C              MOV AX, 04C00h
+012A  CD 21                 INT 021h
