@@ -1,0 +1,17 @@
+*.exe
+*.obj
+*.o
+*.com
+*.bin
+*.map
+
+KompArch/*.EXE
+KompArch/*.DLL
+KompArch/*.ICO
+KompArch/*.HLP
+KompArch/*.PIF
+KompArch/*.OVL
+KompArch/*.TDH
+
+.vscode/
+.git/
