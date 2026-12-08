@@ -1,1 +1,0 @@
-abcdefghijklmnopqrstuvwxyz01234567890123456ABCDEFGHIJKLMNOPQRSTUVWXYZ----****&Programa&Belekas   ^sembleris – programa, transliuojanti asemblerio kalba rasyta programos teksta i objektini (masinos) koda. Nors asemblerio kalba tera mnemoninis procesoriaus 

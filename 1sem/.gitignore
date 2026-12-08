@@ -1,0 +1,28 @@
+*.exe
+*.obj
+*.o
+*.com
+*.bin
+*.map
+
+KompArch/*.EXE
+KompArch/*.DLL
+KompArch/*.ICO
+KompArch/*.HLP
+KompArch/*.PIF
+KompArch/*.OVL
+KompArch/*.TDH
+
+.vscode/
+.git/
+
+# GitHub configuration folders
+.github/
+1sem/KompArch/.github/
+
+# Nested Git repositories
+1sem/PI/11-uzduotis/6b0e80c24e2c247595511244/.git/
+1sem/PI/13-uzduotis/6b17ba429ecbdb94fb511fea/.git/
+1sem/PI/05-uzduotis/.git/
+1sem/PI/pi-python/.git/
+
