@@ -6,9 +6,9 @@ typedef struct Mazgas {
     struct Mazgas *kitas;
 } Mazgas;
 
-int prideti(Mazgas **pradzia, int reiksme);
+void prideti(Mazgas **pradzia, int reiksme);
 void spausdinti(Mazgas *pradzia);
 void suspausti(Mazgas **pradzia);
-void atlaisvinti(Mazgas **pradzia);
+void atlaisvinti(Mazgas *pradzia);
 
 #endif

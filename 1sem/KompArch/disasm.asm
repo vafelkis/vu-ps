@@ -7,7 +7,6 @@ start:
     jmp main
 
 bufsize  equ 256
-
 infh     dw 0
 outfh    dw 0
 inbuf    db 256 dup(0)
@@ -104,11 +103,11 @@ s_seg    db "SEG $"
 s_db     db "DB $"
 
 s_help   db "Disassembler'is, Intel *c 8086, COM failams", 13, 10
-         db "Autorius: Karolis Struckus, 1 kursas, 1 grupe", 13, 10
-         db "Programa nuskaito .COM faila ir jo komandas israso asemblerio kodu i teksto faila.", 13, 10
-         db "Naudojimas: disasm2 input.com output.txt", 13, 10, "$"
-s_rerr   db "Klaida skaitant faila", 13, 10, "$"
-s_werr   db "Klaida rasant i faila", 13, 10, "$"
+         db "Autorius: Karolis, 1 kursas, 1 grupe", 13, 10
+         db "Programa nuskaito .COM failą ir jo komandas israšo asemblerio kodu į teksto failą.", 13, 10
+         db "Naudojimas: disasm ivestis.com isvestis.txt", 13, 10, "$"
+s_rerr   db "Klaida skaitant failą", 13, 10, "$"
+s_werr   db "Klaida rašant į failą", 13, 10, "$"
 
 main:
     push cs
@@ -122,7 +121,7 @@ main:
     jne m1
     cmp byte ptr [si+1], '?'
     je Help
-m1:
+m1: 
     mov di, offset name1
     call CopyArg
     call SkipSp
@@ -166,7 +165,15 @@ ml_keep:
     mov ptrsz, 0
     mov wf, 0
     mov tp, offset tbuf
+    cmp curip, 026Bh
+    jb ml_decode
+    call GetByte
+    jmp ml_after_decode
+
+ml_decode:
     call Decode
+
+ml_after_decode:
     cmp eof, 0
     jne finish
     cmp prefix_now, 0
@@ -673,7 +680,7 @@ br_close:
     mov al, ']'
     jmp PutChar
 
-Decode:
+Decode: 
     call GetByte
     mov opc, al
     mov ah, al

@@ -124,7 +124,7 @@ hex_digit:
 print_hex endp
 
 intro db 'Programa: INT 0 pertraukimo apdorojimas', 13, 10
-      db 'Autorius: Karolis Struckus', 13, 10, '$'
+      db 'Autorius: Karolis', 13, 10, '$'
 
 msg db 13, 10, 'Dalyba is nulio! $'
 opcode db '  F7F3  $'
