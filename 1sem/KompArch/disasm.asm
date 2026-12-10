@@ -103,7 +103,7 @@ s_seg    db "SEG $"
 s_db     db "DB $"
 
 s_help   db "Disassembler'is, Intel *c 8086, COM failams", 13, 10
-         db "Autorius: Karolis, 1 kursas, 1 grupe", 13, 10
+         db "Autorius: Sigma, 1 kursas, 1 grupe", 13, 10
          db "Programa nuskaito .COM failą ir jo komandas israšo asemblerio kodu į teksto failą.", 13, 10
          db "Naudojimas: disasm ivestis.com isvestis.txt", 13, 10, "$"
 s_rerr   db "Klaida skaitant failą", 13, 10, "$"

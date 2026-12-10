@@ -1,6 +1,6 @@
 # Kodavimo standartas
 
-**Autorius:** Karolis   
+**Autorius:** Sigma   
 **Grupė:** Programų sistemos, 1 grupė  
 **Programavimo kalba:** C
 
